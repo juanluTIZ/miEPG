@@ -241,4 +241,3 @@ M+ Wimbledon UHD,M+ Wimbledon,https://raw.githubusercontent.com/davidmuma/picons
 LaLiga TV Hypermotion 4,LaLiga TV Hypermotion 4,https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/LaLiga%20TV%20Hypermotion%204.png
 Veo7,Veo7,https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Veo7.png
 Replay,Replay,https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Replay.png
-
