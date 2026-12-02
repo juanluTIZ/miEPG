@@ -5,6 +5,7 @@ Antena 3 HD,Antena 3,https://raw.githubusercontent.com/davidmuma/picons_dobleM/m
 Cuatro HD,Cuatro,https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Cuatro.png
 Telecinco HD,Telecinco,https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Telecinco.png
 La Sexta HD,La Sexta,https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/La%20Sexta.png
+La Séptima,La Séptima,https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/La%20S%C3%A9ptima.png
 M+ Estrenos HD,M+ Estrenos,https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Estrenos.png
 M+ Hits HD,M+ Hits,https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Hits.png
 M+ Originales HD,M+ Originales,https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Originales.png
@@ -148,6 +149,8 @@ M+ Deportes 3,M+ Deportes 3,https://raw.githubusercontent.com/davidmuma/picons_d
 M+ Baloncesto,M+ Baloncesto,https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Baloncesto.png
 M+ Baloncesto 2,M+ Baloncesto 2,https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Baloncesto%202.png
 M+ Baloncesto 3,M+ Baloncesto 3,https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Baloncesto%203.png
+M+ Baloncesto 4,M+ Baloncesto 4,https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Baloncesto%204.png
+M+ Baloncesto 5,M+ Baloncesto 5,https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Baloncesto%205.png
 M+ Golf HD,M+ Golf,https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Golf.png
 M+ Golf 2 HD,M+ Golf 2,https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Golf%202.png
 DAZN F1 HD,DAZN F1,https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/DAZN%20F1.png
@@ -236,3 +239,6 @@ M+ Liga de Campeones 2 HDR,M+ Liga de Campeones 2 HDR,https://raw.githubusercont
 Eurosport 4K,Eurosport 4K,https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Eurosport%204K.png
 M+ Wimbledon UHD,M+ Wimbledon,https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Wimbledon.png
 LaLiga TV Hypermotion 4,LaLiga TV Hypermotion 4,https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/LaLiga%20TV%20Hypermotion%204.png
+Veo7,Veo7,https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Veo7.png
+Replay,Replay,https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Replay.png
+
